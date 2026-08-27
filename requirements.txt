@@ -1,0 +1,40 @@
+# ---------- UI ----------
+streamlit>=1.35.0
+
+# ---------- YouTube / Audio Handling ----------
+yt-dlp>=2024.8.6
+pydub>=0.25.1
+ffmpeg-python>=0.2.0
+
+# ---------- Transcription (Whisper) ----------
+faster-whisper>=1.0.3      # replaces openai-whisper due to numba/llvmlite incompatibility with Python 3.13
+torch>=2.2.0
+torchaudio>=2.2.0
+
+# ---------- Translation (Hindi -> English) ----------
+deep-translator>=1.11.4
+# googletrans==4.0.0-rc1  # optional alternative, can be unstable
+
+# ---------- LLM / LangChain (Mistral API) ----------
+langchain>=0.2.11
+langchain-core>=0.2.24
+langchain-community>=0.2.10
+langchain-mistralai>=0.1.11
+
+# ---------- RAG: Vector Store + Embeddings ----------
+chromadb>=0.5.5
+sentence-transformers>=3.0.1
+langchain-huggingface>=0.0.3
+huggingface-hub>=0.24.5
+
+# ---------- PDF / TXT Export ----------
+fpdf2>=2.7.9
+reportlab>=4.2.2
+
+# ---------- Utilities ----------
+audioop-lts>=0.2.2           # drop-in replacement for Python 3.13's removed audioop module (required by pydub)
+python-dotenv>=1.0.1
+tiktoken>=0.7.0
+numpy>=1.26.4
+pandas>=2.2.2
+tqdm>=4.66.4
